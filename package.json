@@ -1,0 +1,19 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "testin api",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+     "server" : "nodemon server.js"
+  },
+  "author": "Saikiran",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
